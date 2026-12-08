@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>&lt;by.us&gt; | De devs para devs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #0D1117;
+      color: #F4F4F5;
+      font-family: 'JetBrains Mono', monospace;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .container {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      border: 2px solid #2D333B;
+      border-radius: 14px;
+      padding: 10px 20px;
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      background: #161B22;
+    }
+    .logo-badge .dot { color: #8B5CF6; margin: 0 2px; }
+    .logo-badge .us-pill {
+      background-color: #8B5CF6;
+      color: #0D1117;
+      padding: 2px 10px;
+      border-radius: 8px;
+      margin-left: 4px;
+    }
+    .subtitle {
+      font-size: 0.9rem;
+      color: #A1A1AA;
+      line-height: 1.5;
+      margin-bottom: 28px;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .btn {
+      display: block;
+      text-decoration: none;
+      background-color: #161B22;
+      color: #F4F4F5;
+      border: 1px solid #30363D;
+      padding: 16px 20px;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .btn:hover {
+      border-color: #8B5CF6;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 20px rgba(139, 92, 246, 0.2);
+    }
+    .btn.primary {
+      background-color: #8B5CF6;
+      color: #0D1117;
+      border-color: #8B5CF6;
+    }
+    .btn.primary:hover {
+      background-color: #7C3AED;
+      color: #FFFFFF;
+    }
+    .footer {
+      margin-top: 36px;
+      font-size: 0.75rem;
+      color: #52525B;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo-badge">
+      <span>&lt;by</span><span class="dot">.</span><span class="us-pill">us&gt;</span>
+    </div>
+
+    <p class="subtitle">
+      De devs para devs 💻<br>
+      Nossos projetos, tech &amp; vitrine para a comunidade.
+    </p>
+
+    <div class="links">
+   
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSeCOAvBn51K-k5YNd5rMCGNBel8dFenNtN8_-Lmb1_y2jWBuQ/viewform" target="_blank" class="btn primary">
+        🚀 Divulgue seu projeto (PT-BR)
+      </a>
+
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScWDitQfRRZEB5zb61cfdHIigd87zicwOxYHJqWmAeTKaD0dg/viewform" target="_blank" class="btn">
+        🌎 Submit your project (EN)
+      </a>
+
+      <a href="https://github.com/SEU_USUARIO" target="_blank" class="btn">
+        💻 Nosso GitHub
+      </a>
+
+      <a href="mailto:byus.code@gmail.com" class="btn">
+        📩 Contato / Parcerias
+      </a>
+    </div>
+
+    <div class="footer">
+      // built &lt;by.us&gt;
+    </div>
+  </div>
+</body>
+</html>
